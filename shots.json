@@ -1,0 +1,34 @@
+[
+  {
+    "file": "1-beranda.jpg",
+    "path": "#/",
+    "viewport": {
+      "height": 1050,
+      "width": 1280
+    }
+  },
+  {
+    "file": "2-ekonomi.jpg",
+    "path": "#/ekonomi",
+    "viewport": {
+      "height": 800,
+      "width": 1280
+    }
+  },
+  {
+    "file": "3-sosial.jpg",
+    "path": "#/sosial",
+    "viewport": {
+      "height": 800,
+      "width": 1280
+    }
+  },
+  {
+    "file": "4-beranda-hp.jpg",
+    "path": "#/",
+    "viewport": {
+      "height": 844,
+      "width": 390
+    }
+  }
+]
