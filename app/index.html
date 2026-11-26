@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DataNusa · Portal Statistik Indonesia</title>
+<meta name="description" content="DataNusa — portal statistik Indonesia: penduduk, ekonomi, ketenagakerjaan, harga dan inflasi, serta kemiskinan, dari data resmi BPS.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="bar-merek">
+    <a class="merek" href="#/">Data<span>Nusa</span></a>
+    <p class="tagline">Portal Statistik Indonesia — data resmi BPS, diringkas untuk semua orang</p>
+  </div>
+  <nav class="nav" aria-label="Navigasi utama">
+    <a href="#/" data-rute="/">Beranda</a>
+    <a href="#/penduduk" data-rute="/penduduk">Kependudukan</a>
+    <a href="#/ekonomi" data-rute="/ekonomi">Ekonomi</a>
+    <a href="#/tenaga-kerja" data-rute="/tenaga-kerja">Ketenagakerjaan</a>
+    <a href="#/harga" data-rute="/harga">Harga &amp; Inflasi</a>
+    <a href="#/sosial" data-rute="/sosial">Sosial &amp; Kemiskinan</a>
+  </nav>
+</header>
+
+<main id="app" aria-live="polite">
+  <noscript><p>DataNusa membutuhkan JavaScript untuk menampilkan grafik dan tabel interaktif.
+  Angka ringkas: penduduk 2024 sebanyak 281,6 juta jiwa, PDB 2024 Rp22.139 triliun (tumbuh 5,03%),
+  pengangguran 4,76% (Feb 2025), kemiskinan 8,47% (Mar 2025), inflasi 1,57% (2024). Sumber: BPS.</p></noscript>
+  <p>Memuat data statistik…</p>
+</main>
+
+<footer>
+  <p>DataNusa adalah portal statistik independen. Semua angka berasal dari publikasi Badan Pusat Statistik (BPS)
+  dan dicantumkan sumber beserta tahunnya di setiap halaman. DataNusa bukan situs resmi BPS.</p>
+  <p>Angka dapat berubah saat BPS merilis revisi. Terakhir diperbarui: November 2026.</p>
+</footer>
+
+<script src="data.js"></script>
+<script src="charts.js"></script>
+<script src="views.js"></script>
+<script src="main.js"></script>
+</body>
+</html>

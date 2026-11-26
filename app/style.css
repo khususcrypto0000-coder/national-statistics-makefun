@@ -1,0 +1,323 @@
+/* DataNusa — gaya portal statistik.
+   Palet: biru laut sebagai warna utama, oranye sebagai aksen data kedua,
+   hijau untuk tren baik. Font sistem saja, tanpa unduhan apa pun. */
+
+:root {
+  --biru: #0b5fa5;
+  --biru-tua: #084a82;
+  --biru-muda: #e8f1f8;
+  --oranye: #d97706;
+  --hijau: #0e7a5f;
+  --tinta: #1f2a37;
+  --abu: #5b6b7c;
+  --garis: #dde4ea;
+  --latar: #f4f7fa;
+  --kartu: #ffffff;
+  --merah: #b91c1c;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  color: var(--tinta);
+  background: var(--latar);
+  line-height: 1.55;
+  font-size: 16px;
+}
+
+/* ---------- Header dan navigasi ---------- */
+header.top {
+  background: var(--biru-tua);
+  color: #fff;
+}
+
+.bar-merek {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 16px 20px 0;
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.merek {
+  font-size: 28px;
+  font-weight: 800;
+  letter-spacing: -0.5px;
+  color: #fff;
+  text-decoration: none;
+}
+
+.merek span { color: #ffd166; }
+
+.tagline {
+  margin: 0;
+  font-size: 14px;
+  color: #cfe3f2;
+}
+
+nav.nav {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 10px 20px 0;
+  display: flex;
+  gap: 4px;
+  flex-wrap: wrap;
+}
+
+nav.nav a {
+  color: #d7e6f2;
+  text-decoration: none;
+  padding: 8px 14px;
+  border-radius: 8px 8px 0 0;
+  font-size: 15px;
+}
+
+nav.nav a:hover { background: rgba(255, 255, 255, 0.12); color: #fff; }
+
+nav.nav a.aktif {
+  background: var(--latar);
+  color: var(--biru-tua);
+  font-weight: 700;
+}
+
+/* ---------- Isi utama ---------- */
+main {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 24px 20px 40px;
+}
+
+h1 {
+  font-size: 30px;
+  margin: 4px 0 8px;
+  letter-spacing: -0.5px;
+}
+
+h2 {
+  font-size: 20px;
+  margin: 0 0 6px;
+}
+
+.deskripsi {
+  color: var(--abu);
+  margin: 0 0 16px;
+  max-width: 72ch;
+}
+
+.sumber {
+  font-size: 13px;
+  color: var(--abu);
+  margin: 10px 0 0;
+}
+
+.petunjuk {
+  font-size: 13px;
+  color: var(--abu);
+  margin: 8px 0 0;
+}
+
+/* ---------- Hero beranda ---------- */
+.hero {
+  background: linear-gradient(120deg, var(--biru) 0%, var(--biru-tua) 70%);
+  color: #fff;
+  border-radius: 14px;
+  padding: 28px 28px 24px;
+  margin-bottom: 20px;
+}
+
+.hero h1 {
+  font-size: 32px;
+  margin: 0 0 10px;
+  color: #fff;
+}
+
+.hero p { margin: 0 0 8px; max-width: 70ch; }
+
+.hero-meta {
+  font-size: 14px;
+  color: #cfe3f2;
+}
+
+/* ---------- Kartu KPI ---------- */
+.kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+  margin-bottom: 20px;
+}
+
+.kpi {
+  background: var(--kartu);
+  border: 1px solid var(--garis);
+  border-radius: 12px;
+  padding: 16px 18px;
+}
+
+.kpi-nilai {
+  font-size: 30px;
+  font-weight: 800;
+  color: var(--biru-tua);
+  letter-spacing: -0.5px;
+  line-height: 1.2;
+}
+
+.kpi-label {
+  font-weight: 700;
+  margin-top: 4px;
+}
+
+.kpi-ket {
+  font-size: 13px;
+  color: var(--abu);
+  margin-top: 2px;
+}
+
+/* ---------- Panel dan grafik ---------- */
+.panel {
+  background: var(--kartu);
+  border: 1px solid var(--garis);
+  border-radius: 12px;
+  padding: 20px 22px;
+  margin-bottom: 20px;
+}
+
+.panel-grid {
+  display: grid;
+  grid-template-columns: 1.15fr 1fr;
+  gap: 20px;
+}
+
+.panel-grid .panel { margin-bottom: 0; }
+
+canvas {
+  display: block;
+  width: 100%;
+}
+
+/* ---------- Tautan cepat beranda ---------- */
+.tautan-cepat {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.tautan-cepat a {
+  display: block;
+  padding: 12px 14px;
+  border: 1px solid var(--garis);
+  border-radius: 10px;
+  color: var(--biru-tua);
+  text-decoration: none;
+  font-weight: 600;
+  background: var(--biru-muda);
+}
+
+.tautan-cepat a:hover { border-color: var(--biru); }
+
+/* ---------- Kontrol (select) ---------- */
+.kontrol {
+  display: flex;
+  gap: 18px;
+  flex-wrap: wrap;
+  margin-bottom: 12px;
+}
+
+.kontrol label {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--tinta);
+}
+
+.kontrol select {
+  margin-left: 6px;
+  padding: 7px 10px;
+  border: 1px solid var(--garis);
+  border-radius: 8px;
+  font-size: 14px;
+  background: #fff;
+  color: var(--tinta);
+}
+
+/* ---------- Tab ---------- */
+.tab {
+  display: flex;
+  gap: 6px;
+  margin-bottom: 16px;
+  border-bottom: 2px solid var(--garis);
+}
+
+.tab button {
+  border: none;
+  background: none;
+  padding: 10px 16px;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--abu);
+  cursor: pointer;
+  border-bottom: 3px solid transparent;
+  margin-bottom: -2px;
+}
+
+.tab button:hover { color: var(--biru-tua); }
+
+.tab button.tab-aktif {
+  color: var(--biru-tua);
+  border-bottom-color: var(--biru);
+}
+
+/* ---------- Tabel ---------- */
+.tabel {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 14px;
+  font-size: 15px;
+}
+
+.tabel th, .tabel td {
+  padding: 9px 12px;
+  border-bottom: 1px solid var(--garis);
+  text-align: left;
+}
+
+.tabel th {
+  background: var(--biru-muda);
+  color: var(--biru-tua);
+  cursor: pointer;
+  user-select: none;
+  white-space: nowrap;
+}
+
+.tabel th:hover { background: #d6e7f3; }
+
+.tabel td.angka, .tabel th.angka { text-align: right; }
+
+.tabel tbody tr:hover { background: #f0f5f9; }
+
+/* ---------- Footer ---------- */
+footer {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 0 20px 32px;
+  color: var(--abu);
+  font-size: 13px;
+}
+
+footer p { margin: 4px 0; }
+
+/* ---------- Layar kecil ---------- */
+@media (max-width: 760px) {
+  .kpi-grid { grid-template-columns: 1fr 1fr; }
+  .panel-grid { grid-template-columns: 1fr; }
+  .tautan-cepat { grid-template-columns: 1fr; }
+  .hero h1 { font-size: 26px; }
+  h1 { font-size: 26px; }
+  .kpi-nilai { font-size: 24px; }
+  nav.nav a { padding: 8px 10px; font-size: 14px; }
+  .panel { padding: 16px; }
+  .tabel { font-size: 13px; }
+  .tabel th, .tabel td { padding: 7px 8px; }
+}
